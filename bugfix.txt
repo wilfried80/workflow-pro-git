@@ -1,0 +1,24 @@
+fatal: The current branch main has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin main   
+
+⚙️ Explication du bug
+
+Ce message signifie que :
+
+Tu es sur une branche locale appelée main
+
+Mais Git ne sait pas encore à quelle branche distante (sur GitHub) il doit envoyer les commits.
+👉 En d’autres termes, ta branche locale n’est pas suivie par une branche distante.
+
+💡 Solution
+
+Tu dois simplement lier ta branche locale à la branche distante correspondante.
+
+Exécute cette commande :git push --set-upstream origin main
+
+git push --set-upstream origin main
+
+
+🔁 Cela crée la liaison entre ta branche locale main et la branche main du dépôt distant nommé origin.
